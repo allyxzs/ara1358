@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 744" font-family="sans-serif">
+<rect width="900" height="100%" fill="#200d16"/>
+<text x="40" y="48" font-size="26" font-weight="bold" fill="#f7f2ea">ARA 1358 — Craft Explorer · node degree</text>
+<text x="40" y="96" font-size="16" fill="#e8dccb">signed</text>
+<rect x="340" y="76" width="460" height="26" rx="8" fill="#d94f8e"/>
+<text x="812" y="96" font-size="16" font-weight="bold" fill="#f7f2ea">19</text>
+<text x="40" y="150" font-size="16" fill="#e8dccb">river</text>
+<rect x="340" y="130" width="339" height="26" rx="8" fill="#f08a4b"/>
+<text x="691" y="150" font-size="16" font-weight="bold" fill="#f7f2ea">14</text>
+<text x="40" y="204" font-size="16" fill="#e8dccb">knots</text>
+<rect x="340" y="184" width="242" height="26" rx="8" fill="#d94f8e"/>
+<text x="594" y="204" font-size="16" font-weight="bold" fill="#f7f2ea">10</text>
+<text x="40" y="258" font-size="16" fill="#e8dccb">painting</text>
+<rect x="340" y="238" width="242" height="26" rx="8" fill="#f08a4b"/>
+<text x="594" y="258" font-size="16" font-weight="bold" fill="#f7f2ea">10</text>
+<text x="40" y="312" font-size="16" fill="#e8dccb">North</text>
+<rect x="340" y="292" width="218" height="26" rx="8" fill="#d94f8e"/>
+<text x="570" y="312" font-size="16" font-weight="bold" fill="#f7f2ea">9</text>
+<text x="40" y="366" font-size="16" fill="#e8dccb">Northeast</text>
+<rect x="340" y="346" width="218" height="26" rx="8" fill="#f08a4b"/>
+<text x="570" y="366" font-size="16" font-weight="bold" fill="#f7f2ea">9</text>
+<text x="40" y="420" font-size="16" fill="#e8dccb">Southeast</text>
+<rect x="340" y="400" width="218" height="26" rx="8" fill="#d94f8e"/>
+<text x="570" y="420" font-size="16" font-weight="bold" fill="#f7f2ea">9</text>
+<text x="40" y="474" font-size="16" fill="#e8dccb">ceremony</text>
+<rect x="340" y="454" width="218" height="26" rx="8" fill="#f08a4b"/>
+<text x="570" y="474" font-size="16" font-weight="bold" fill="#f7f2ea">9</text>
+<text x="40" y="528" font-size="16" fill="#e8dccb">rare</text>
+<rect x="340" y="508" width="218" height="26" rx="8" fill="#d94f8e"/>
+<text x="570" y="528" font-size="16" font-weight="bold" fill="#f7f2ea">9</text>
+<text x="40" y="582" font-size="16" fill="#e8dccb">wedding</text>
+<rect x="340" y="562" width="218" height="26" rx="8" fill="#f08a4b"/>
+<text x="570" y="582" font-size="16" font-weight="bold" fill="#f7f2ea">9</text>
+<text x="40" y="636" font-size="16" fill="#e8dccb">ceramics</text>
+<rect x="340" y="616" width="194" height="26" rx="8" fill="#d94f8e"/>
+<text x="546" y="636" font-size="16" font-weight="bold" fill="#f7f2ea">8</text>
+<text x="40" y="690" font-size="16" fill="#e8dccb">fire</text>
+<rect x="340" y="670" width="194" height="26" rx="8" fill="#f08a4b"/>
+<text x="546" y="690" font-size="16" font-weight="bold" fill="#f7f2ea">8</text>
+</svg>
