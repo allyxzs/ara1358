@@ -1,0 +1,92 @@
+{
+  "pieces": [
+    {
+      "name": "Panela de Barro Preto",
+      "technique": "ceramics",
+      "material": "clay",
+      "region": "Southeast",
+      "tags": [
+        "fire",
+        "kitchen",
+        "signed"
+      ]
+    },
+    {
+      "name": "Rede de Renda de Bilro",
+      "technique": "lace",
+      "material": "cotton thread",
+      "region": "Northeast",
+      "tags": [
+        "knots",
+        "wedding",
+        "signed"
+      ]
+    },
+    {
+      "name": "Cesto de Palha",
+      "technique": "basketry",
+      "material": "straw",
+      "region": "North",
+      "tags": [
+        "knots",
+        "river",
+        "harvest"
+      ]
+    },
+    {
+      "name": "Viola de Cocho",
+      "technique": "luthiery",
+      "material": "wood",
+      "region": "Midwest",
+      "tags": [
+        "music",
+        "river",
+        "signed"
+      ]
+    },
+    {
+      "name": "Manto de Penas",
+      "technique": "featherwork",
+      "material": "feathers",
+      "region": "North",
+      "tags": [
+        "ceremony",
+        "river",
+        "rare"
+      ]
+    },
+    {
+      "name": "Azulejo Pintado",
+      "technique": "ceramics",
+      "material": "glazed clay",
+      "region": "South",
+      "tags": [
+        "fire",
+        "painting",
+        "kitchen"
+      ]
+    },
+    {
+      "name": "Boneca de Pano",
+      "technique": "dollmaking",
+      "material": "fabric",
+      "region": "Northeast",
+      "tags": [
+        "wedding",
+        "painting",
+        "childhood"
+      ]
+    },
+    {
+      "name": "Escultura em Pedra-Sabao",
+      "technique": "stone carving",
+      "material": "soapstone",
+      "region": "Southeast",
+      "tags": [
+        "ceremony",
+        "signed",
+        "rare"
+      ]
+    }
+  ]
+}
